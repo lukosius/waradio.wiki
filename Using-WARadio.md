@@ -56,7 +56,7 @@ This window controls application settings.
 
 General tab is for the most common application settings. Here you can set that WARadio will start with Windows, start minimized, or start playing automatically after launch.
 
-In Hotkeys tab you can see all available keyboard shortcuts. Here are all of them:
+In Hotkeys tab you can see all available keyboard shortcuts. All Hotkeys are on application level for now. Here is the list:
 
 * `Ctrl + P`: start/stop playing
 * `Ctrl + M`: mute/unmute sound
