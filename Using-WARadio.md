@@ -1,3 +1,6 @@
+* [Main Window](#main-window)
+* [Settings Window](#settings-window)
+
 # Main Window
 
 ![Main Window](https://raw.github.com/lukosius/waradio/master/screenshots/2016_05_24_02.png)
@@ -44,3 +47,21 @@ From left:
 ## Status line
 
 Shows application status.
+
+# Settings Window
+
+![Settings Window](https://raw.github.com/lukosius/waradio/master/screenshots/2016_05_24_08.png)
+
+This window controls application settings.
+
+General tab is for the most common application settings. Here you can set that WARadio will start with Windows, start minimized, or start playing automatically after launch.
+
+In Hotkeys tab you can see all available keyboard shortcuts. Here are all of them:
+
+* `Ctrl + P`: start/stop playing
+* `Ctrl + M`: mute/unmute sound
+* `Ctrl + Num+`: increase sound volume
+* `Ctrl + Num-`: decrease sound volume
+* `Ctrl + F`: open search dialog
+
+Last tab contains information about WARadio.
